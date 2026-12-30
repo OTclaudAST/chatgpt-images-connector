@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@modelcontextprotocol/server": "npm:@modelcontextprotocol/server@2.6.0",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.121.0",
+    "fast-png": "npm:fast-png@8.0.0",
+    "jpeg-js": "npm:jpeg-js@0.4.4",
+    "zod": "npm:zod@4.6.7"
+  }
+}
